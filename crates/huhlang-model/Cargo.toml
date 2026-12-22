@@ -1,0 +1,15 @@
+[package]
+name = "huhlang-model"
+description = "Inference for fastText-style supervised models (.bin and .ftz) in safe Rust, from bytes"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license = "Apache-2.0"
+repository.workspace = true
+authors.workspace = true
+keywords = ["fasttext", "inference", "model"]
+categories = ["text-processing"]
+
+[lints]
+workspace = true

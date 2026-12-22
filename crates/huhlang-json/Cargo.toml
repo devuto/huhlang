@@ -1,0 +1,21 @@
+[package]
+name = "huhlang-json"
+description = "huh?'s answers as the JSON the huh command prints, shared by the command and the JavaScript and Python packages"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license = "Apache-2.0"
+repository.workspace = true
+authors.workspace = true
+keywords = ["language-detection", "json"]
+categories = ["text-processing"]
+
+[dependencies]
+huhlang.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true

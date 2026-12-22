@@ -1,0 +1,33 @@
+[package]
+name = "huhlang-cli"
+description = "The huh command: language detection for texts, lines and JSON records, with code and logs in a message left out"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license = "Apache-2.0 AND MIT AND LicenseRef-devuto-model-1.0"
+repository.workspace = true
+authors.workspace = true
+readme = "../../README.md"
+keywords = ["language-detection", "langid", "cli", "jsonl", "chat"]
+categories = ["command-line-utilities", "text-processing"]
+autobins = false
+
+# Two names for one command: `huh`, and `huhlang` for a machine where another package installs a `huh` too.
+[[bin]]
+name = "huh"
+path = "src/main.rs"
+
+[[bin]]
+name = "huhlang"
+path = "src/bin/huhlang.rs"
+# Its docs would land where the huhlang library's do; the two commands are one, documented once.
+doc = false
+
+[dependencies]
+huhlang.workspace = true
+huhlang-json.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

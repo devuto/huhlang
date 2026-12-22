@@ -1,0 +1,42 @@
+# huh?'s crates: the library (huhlang), its model reader, its JSON answers and the huh command.
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+# The oldest Rust that builds these crates, which a project depending on them needs: 1.88 stabilised the slices'
+# `as_chunks` that huhlang-model reads the model with (1.87 fails on it). rust-toolchain.toml is the newer Rust
+# this repository builds with, and the crates' tests pass on both.
+rust-version = "1.88.0"
+# crates.io only. deny.toml and the third-party licence settings read this to leave huh?'s own crates out of the
+# third-party checks (`registries = ["crates-io"]` there).
+publish = ["crates-io"]
+repository = "https://github.com/devuto/huhlang"
+authors = ["devuto GmbH"]
+
+[workspace.dependencies]
+# The workspace's own crates, released together at the workspace version.
+huhlang = { path = "crates/huhlang", version = "=1.0.0" }
+huhlang-json = { path = "crates/huhlang-json", version = "=1.0.0" }
+huhlang-model = { path = "crates/huhlang-model", version = "=1.0.0" }
+# Pinned exactly.
+serde_json = "=1.0.154"
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+missing_docs = "deny"
+missing_debug_implementations = "deny"
+
+[workspace.lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "deny", priority = -1 }
+# Every lint exception says why (the quality bar's C4).
+allow_attributes_without_reason = "deny"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+debug = "line-tables-only"

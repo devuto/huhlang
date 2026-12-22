@@ -1,0 +1,139 @@
+huh? Model Licence, version 1.0
+
+Copyright 2026 devuto GmbH. All rights reserved, except as granted below.
+
+1. What this licence covers
+
+   "The Model" is huh?'s language model: the file huhlang.ftz (crates/huhlang/data/huhlang.ftz in huh?'s
+   repository), the same data compiled into a build of huh? (the huh command, the huhlang libraries, and the packages
+   for JavaScript, Python, Java and other programming languages), and every copy of it. It also covers any
+   substantial part of it, and any version of it that anyone has changed or converted, however that was done;
+   Section 3 applies to all of these. huh?'s source code, which does not include the Model, is under the Apache
+   License 2.0 (LICENSE-APACHE), not under this licence.
+
+   "You" means the person or organisation that uses, copies or distributes the Model. When you act for an
+   organisation, the organisation is bound by this licence, and the licence also covers the people who act for it.
+
+   This licence is a permission under whatever rights devuto GmbH has in the Model, and a contract between you and
+   devuto GmbH. devuto GmbH offers it to everyone. You accept it by using, copying or distributing the Model; you do
+   not need to tell devuto GmbH. If you do not accept it, do not use, copy or distribute the Model. If the Model is
+   not protected by copyright or any other right, you have still agreed to these terms.
+
+2. What you may do
+
+   devuto GmbH grants you, free of charge, a worldwide, non-exclusive, non-transferable, perpetual and irrevocable
+   licence, which ends only as Section 7 says, to:
+
+   a. use the unchanged Model for any purpose, including commercial purposes, with any software;
+   b. copy and distribute the unchanged Model on its own, with huh?'s source code or in a build of huh?, or as part of
+      a product or service of your own (for example as a dependency of your application, or inside a container image
+      or installer), also when you charge for that product or service as Section 3c allows; and
+   c. let the users of that product or service use the Model as part of it.
+
+   "Unchanged" means that a program reading the Model gets exactly the bytes devuto GmbH distributes. Compressing,
+   encoding or packaging the Model, or compiling it into a program, is not a change as long as exactly those bytes
+   come back; converting it into another model format is a change, even when it can be converted back. Loading the
+   Model and running it to get its answers is not a change either, also when only some of its languages are
+   considered (as huh?'s option `only` does). Changing any of its numbers or words is a change, also when it happens
+   only in memory while a program runs, for example by training them or by applying a patch or adapter.
+
+   When you give the Model to others, or have their devices fetch it (as a web page does), include this licence, the
+   NOTICE file and ATTRIBUTION.md, or a link to where devuto GmbH publishes the version that came with your copy, where
+   your product shows or ships its other licence notices (for example in a licence file next to the program, an "about"
+   or licences screen, or the source of a web page); if it has no such place, put them in its documentation or next to
+   the Model. You may change their layout and combine them with other notices, but not their content. You need not do
+   this when the Model stays on systems that only you control, for example to provide an online service, and you give
+   nobody a copy.
+
+   Everyone who receives the Model, from devuto GmbH or from anyone else, receives this licence directly from devuto
+   GmbH. You may not grant sublicences, and you may not offer the Model under terms that allow what this licence
+   does not allow; you may put your own product under your own terms. Package registries and their mirrors (such as
+   crates.io, npm, PyPI and Maven Central) may store and redistribute, unchanged, huh?'s packages and other packages
+   that contain the unchanged Model, as part of their service for all the packages they hold.
+
+   This licence includes a licence under any patent devuto GmbH holds, to the extent you need it to do what this
+   section allows.
+
+3. What you may not do, yourself or through anyone else
+
+   a. Change the Model: retrain, fine-tune, prune, re-quantise or distil it, or convert it into another model
+      format; make, use or distribute a patch, adapter or other file that changes its numbers or words when applied;
+      use any of its learned numbers, a substantial part of its word list, or any number it computes that huh?'s
+      packages do not return (such as its word or text vectors), in another model or to train or start one (running
+      the unchanged Model next to other models, and using what huh?'s packages return, its answers, scores and
+      probabilities, within the limits of 3b, is allowed); or use, copy or distribute a changed version of it.
+   b. Use the Model's answers, scores or probabilities to train, tune or build another language identifier (a
+      model, word list or program made to tell which language a text is in without running the Model), or to make
+      any model imitate the Model, whether as labels or targets or through text you sorted, filtered or labelled with
+      them; give them, or text sorted, filtered or labelled with them, to anyone for such a use; or use or distribute
+      a model that you know, or devuto GmbH has told you, was made in any of these ways. If you give others the
+      Model's answers in bulk, as a service or with text you publish, tell them that huh?'s licence does not allow
+      this use of them. Allowed are: keeping the answers the Model gave you and using them again instead of asking it
+      again; using them to sort, filter, route or label text, also when that text then trains models not made to
+      identify languages (such as translation or chat models); testing the Model; and publishing comparisons.
+   c. Charge for the Model itself: ask a fee, or anything else in return, for the Model, or for a library, package,
+      build, application, container image or online service whose main use is to identify languages with the Model
+      (such as huh?'s own packages, a rebuild of them, a wrapper for another programming language, an app that shows
+      the language of a text, or a language-detection server or API). Charging for your own application or service
+      in which identifying languages is one feature among others is allowed, as long as identifying languages is not
+      charged for on its own, and so is charging for your own work, such as support, as long as paying for it is not
+      a condition of getting the Model. Passing on to the companies of your own group what it costs you to run such a
+      service for them is not charging for it.
+   d. Upload the Model on its own to a platform for sharing models whose terms let its users change it.
+   e. Remove, or change the content of, the copyright notices, this licence, the NOTICE file or the attributions that
+      Section 2 asks you to include.
+
+4. Training text
+
+   The Model was learnt from text from the sources that ATTRIBUTION.md lists. It holds no passage of that text
+   longer than a word: only numbers and a list of about 139,000 words that occur in it (each at least 20 times),
+   with how often each occurs. Those sources ask for credit, which NOTICE and ATTRIBUTION.md give. This licence does
+   not limit any right you have in those texts under their own licences.
+
+5. Answers and names
+
+   devuto GmbH claims no rights in the answers the Model gives you; Section 3b still applies to how you use them.
+
+   Do not use the names huh?, huhlang or devuto, or devuto GmbH's logos, as the name of your own product or service
+   or in a way that suggests devuto GmbH made or endorses it, and do not publish huh? or the Model under these
+   names, or names like them, in a package registry, app store or model hub. You may call an unchanged copy of huh?
+   by its name and say truthfully that your product contains or uses huh? or its Model. Do not present a changed
+   model as huh?'s, or the Model as your own work or anyone else's.
+
+6. No warranty and liability
+
+   The Model is free of charge and provided "as is", without any warranty, express or implied, including
+   merchantability and fitness for a particular purpose. Its answers are machine output and can be wrong.
+
+   devuto GmbH is liable without limit for intent and gross negligence, for injury to life, body or health, for a
+   defect it fraudulently concealed, under a guarantee it gave, and under the German Product Liability Act
+   (Produkthaftungsgesetz). For any other damage caused by slight negligence, it is liable only if it breaks an
+   obligation that makes the use this licence allows possible at all and on which you may regularly rely, and then
+   only for the damage that was typical and foreseeable when you received the Model; where the law frees someone who
+   gives something free of charge from liability for slight negligence (sections 521 and 599 of the German Civil
+   Code), devuto GmbH is not liable for such damage at all. Otherwise devuto GmbH is not liable, except where
+   mandatory law makes it liable. This section also applies to the personal liability of devuto GmbH's employees,
+   representatives and agents.
+
+7. End of the licence
+
+   This licence ends by itself if you break any of its terms. It comes back by itself if the breach was not on
+   purpose and, within 30 days after you learn of it, you end the breach and stop using, and giving others, anything
+   you made by it, such as a changed or trained model. Otherwise it comes back only when devuto GmbH agrees in text
+   form, which it will not refuse without good reason, and until then you may not use, copy or distribute the Model.
+   The licences of people who received the Model from you do not end with yours as long as they follow this licence.
+   Sections 1 and 3 to 9 continue to apply after the licence ends and after you stop using the Model, to the copies,
+   answers and anything else you got under it, and so do devuto GmbH's claims for a breach.
+
+8. Law and courts
+
+   This licence is governed by the law of the Federal Republic of Germany, excluding the UN Convention on Contracts
+   for the International Sale of Goods. If you are a consumer, you also keep the protection of the mandatory law of
+   the country where you live. If you are a merchant (Kaufmann), a legal entity under public law or a special fund
+   under public law, the courts of Berlin, Germany, where devuto GmbH has its registered office, have jurisdiction;
+   devuto GmbH may also sue you where you have your general place of jurisdiction.
+
+9. Versions
+
+   Each copy of the Model is under the version of this licence that devuto GmbH published with it. devuto GmbH may
+   publish later versions; you may choose to follow a later version for any copy.

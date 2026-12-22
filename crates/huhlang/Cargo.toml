@@ -1,0 +1,22 @@
+[package]
+name = "huhlang"
+description = "Language detection for human messages that contain code and logs: 212 languages, says when it can't tell, with its model compiled in"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license = "Apache-2.0 AND MIT AND LicenseRef-devuto-model-1.0"
+repository.workspace = true
+authors.workspace = true
+readme = "../../README.md"
+keywords = ["language-detection", "langid", "nlp", "chat", "text"]
+categories = ["text-processing", "internationalization"]
+
+[dependencies]
+huhlang-model.workspace = true
+
+[build-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true

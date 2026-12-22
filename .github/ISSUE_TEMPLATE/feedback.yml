@@ -1,0 +1,29 @@
+name: Feedback
+description: How huh? works for you, what surprised you, what is missing from the docs.
+labels: [feedback]
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      description: What you used huh? for and how it went. Example texts help; leave out anything private.
+    validations:
+      required: true
+  - type: input
+    id: use
+    attributes:
+      label: Which package
+      description: Optional. The command, JavaScript, Python or Java, and the version.
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Your text and huh?
+      description: >-
+        Issues are public. Send only what you wrote yourself, and leave out personal data such as names, addresses or
+        other people's messages. If you include text someone else wrote, say so and where it is from; devuto GmbH then
+        uses it only to look into your report. If you are under 18, ask a parent before you tick the box.
+        [What devuto GmbH does with issues](https://github.com/devuto/huhlang#ideas-feedback-and-bugs) ·
+        [Privacy](https://devuto.com/privacy/)
+      options:
+        - label: I give what I wrote myself in this issue to everyone under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), so devuto GmbH and anyone else may use it for any purpose, also commercially and in huh?'s code, tests, documentation and training text, without paying or naming me.
+          required: true

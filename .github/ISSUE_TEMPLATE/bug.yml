@@ -1,0 +1,45 @@
+name: Wrong answer or bug
+description: huh? named the wrong language, could not read a text, or failed in another way.
+labels: [bug]
+body:
+  - type: textarea
+    id: text
+    attributes:
+      label: The text
+      description: The text huh? read, or the smallest one that shows the problem. It becomes public, so leave out anything private, such as names, addresses or other people's messages.
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: The command or call
+      description: For example `huh --spans "..."`, or the JavaScript, Python or Java call and its options.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and what huh? answered
+      description: The language you expected (an ISO 639-3 code such as `deu` helps) and huh?'s output.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The huh? version (the release, or the name of the file you installed) and your system.
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Your text and huh?
+      description: >-
+        Issues are public. Send only what you wrote yourself, and leave out personal data such as names, addresses or
+        other people's messages. If you include text someone else wrote, say so and where it is from; devuto GmbH then
+        uses it only to look into your report. If you are under 18, ask a parent before you tick the box.
+        [What devuto GmbH does with issues](https://github.com/devuto/huhlang#ideas-feedback-and-bugs) ·
+        [Privacy](https://devuto.com/privacy/)
+      options:
+        - label: I give what I wrote myself in this issue to everyone under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), so devuto GmbH and anyone else may use it for any purpose, also commercially and in huh?'s code, tests, documentation and training text, without paying or naming me.
+          required: true

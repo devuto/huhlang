@@ -1,0 +1,61 @@
+huh? (huhlang)
+Copyright 2026 devuto GmbH
+
+huh?'s source code is licensed under the Apache License, Version 2.0 (LICENSE-APACHE). The language model, the file
+crates/huhlang/data/huhlang.ftz and the same data compiled into every build of huh?, is not part of that source code:
+it is licensed under the huh? Model Licence, version 1.0 (LICENSE-MODEL). The writing-system ranges named below are
+under franc's MIT License. A build of huh? contains all three parts, each under its own licence.
+
+The language model was trained by devuto GmbH on text from the sources below. ATTRIBUTION.md, which ships with huh?
+and which `huh --attribution` prints, gives each source's authors and links and is part of this notice:
+
+  Tatoeba, sentences by Tatoeba's contributors (CC BY 2.0 FR)
+  Common Voice sentence collection, Mozilla and Common Voice's contributors (CC0 1.0)
+  OpenAssistant oasst2, the OpenAssistant contributors (Apache-2.0)
+  Global Voices news stories, through OPUS v2018q4 and through OpenLID (CC BY 3.0)
+  DGT-TM through OPUS DGT v2021, (c) European Union, reused under Commission Decision 2011/833/EU
+  Wikinews in Bosnian and Serbian, Wikinews contributors (CC BY 2.5 and CC BY 4.0)
+  Asian Language Treebank (ALT) Parallel Corpus, NICT (CC BY 4.0), translations of English Wikinews stories
+    (CC BY 2.5)
+  ParlaMint 4.1, Erjavec et al., CLARIN.SI (CC BY 4.0)
+  PMIndia v1, Haddow and Kirefu (CC BY 4.0)
+  MIZAN, Kashefi, through the OpenLID dataset (CC BY 4.0)
+  HKCanCor, Luke and Wong, through the OpenLID dataset (CC BY 4.0)
+  Wikidata labels and descriptions, Wikidata's contributors (CC0 1.0)
+
+Changes: sentences from these sources were sampled, filtered, converted to plain text, deduplicated against huh?'s
+test and tuning sets, cut into short pieces as further examples, and used as training text. The model holds no passage
+of them longer than a word, only numbers and a list of words, and no source text is redistributed. None of these
+sources endorses huh?.
+
+The writing-system ranges compiled into every build of huh? come from franc-all 7.2.0
+(https://github.com/wooorm/franc), MIT License; franc's licence file reads:
+
+  (The MIT License)
+
+  Copyright (c) 2014 Titus Wormer <tituswormer@gmail.com>
+  Copyright (c) 2008 Kent S Johnson
+  Copyright (c) 2006 Jacob R Rideout <kde@jacobrideout.net>
+  Copyright (c) 2004 Maciej Ceglowski
+
+  Permission is hereby granted, free of charge, to any person obtaining
+  a copy of this software and associated documentation files (the
+  'Software'), to deal in the Software without restriction, including
+  without limitation the rights to use, copy, modify, merge, publish,
+  distribute, sublicense, and/or sell copies of the Software, and to
+  permit persons to whom the Software is furnished to do so, subject to
+  the following conditions:
+
+  The above copyright notice and this permission notice shall be
+  included in all copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND,
+  EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+  MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+  IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+  CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+  TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+  SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+The code compiled into huh?'s command and packages, with its licences, is in THIRD-PARTY-LICENSES: the Rust crates of
+each build, the Rust standard library with its maths library, and the runtime the Linux builds are linked with.
